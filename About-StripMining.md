@@ -1,5 +1,5 @@
 # Overview
-StripMining is a mod for Minecraft version 1.12.2 that adds highly configurable dynamically generated hammers, excavators and carpenter axes.
+StripMining is a mod for Minecraft version 1.12.2 that adds highly configurable, dynamically generated hammers, excavators and carpenter axes.
 # Excavators
 Excavators are area digging tools used to dig dirt, sand, and any other loose materials.
 # Hammers
