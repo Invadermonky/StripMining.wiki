@@ -40,9 +40,9 @@ not supported.
 This controls the break area of the tool. Tools have been tested and are capable of supporting break
 areas up to `"height": 63` and `"width": 127` with only a small amount of lag.
 ### height
-This controls the height of the break area of the tool. Value must be greater than or equal to 1.
+This controls the height of the break area. Value must be greater than or equal to 1.
 ### width
-This controls the width of the break area of the tool. Value must be greater than or equal to 1.
+This controls the width of the break area. Value must be greater than or equal to 1.
 
 
 
