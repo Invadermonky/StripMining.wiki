@@ -36,3 +36,34 @@ Accepted values include OreDictionary strings, Items, and Items with metadata.
     "width": 3
 }
 ```
+
+
+
+
+
+## Completed Example Script:
+```json
+{
+  "name": "test",
+  "displayName": "Test Hammer",
+  "craftingMaterial": "ingotTest",
+  "breakarea": {
+    "height": 3,
+    "width": 3
+  },
+  "color": {
+    "red": 255,
+    "green": 255,
+    "blue": 255
+  },
+  "tier": 2,
+  "harvestLevel": 2,
+  "durability": 500,
+  "efficiency": 5.4,
+  "damage": 8.0,
+  "attackspeed": -3.3,
+  "enchantability": 14,
+  "enchantable": true,
+  "repairable": true
+}
+```
