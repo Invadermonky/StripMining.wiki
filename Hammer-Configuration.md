@@ -42,7 +42,7 @@ not supported.
 
 
 
-## Completed Example Script:
+## Completed Example Json:
 ```json
 {
   "name": "test",
