@@ -2,5 +2,5 @@
 ## [About StripMining](https://github.com/Invadermonky/StripMining/wiki/About-StripMining)
 ## [Hammers](https://github.com/Invadermonky/StripMining/wiki/Hammers)
 ## [Excavators](https://github.com/Invadermonky/StripMining/wiki/Excavators)
-## [Carpenter Axes](https://github.com/Invadermonky/StripMining/wiki/Carpenter-Axes)
+## [(Bonus) Carpenter Axes](https://github.com/Invadermonky/StripMining/wiki/Carpenter-Axes)
 ## [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
