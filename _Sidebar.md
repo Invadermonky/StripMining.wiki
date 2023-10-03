@@ -9,12 +9,12 @@
 ## [Hammers](https://github.com/Invadermonky/StripMining/wiki/Hammers)
 * [Required Properties](https://github.com/Invadermonky/StripMining/wiki/Hammers#required-properties)
 * [Optional Properties](https://github.com/Invadermonky/StripMining/wiki/Hammers#optional-properties)
-* [Example Excavator Json](https://github.com/Invadermonky/StripMining/wiki/Hammers#example-hammer-json)
+* [Example Hammer Json](https://github.com/Invadermonky/StripMining/wiki/Hammers#example-hammer-json)
 
 ## [Excavators](https://github.com/Invadermonky/StripMining/wiki/Excavators)
 * [Required Properties](https://github.com/Invadermonky/StripMining/wiki/Excavators#required-properties)
 * [Optional Properties](https://github.com/Invadermonky/StripMining/wiki/Excavators#optional-properties)
-* [Example Hammer Json](https://github.com/Invadermonky/StripMining/wiki/Excavators#example-excavator-json)
+* [Example Excavator Json](https://github.com/Invadermonky/StripMining/wiki/Excavators#example-excavator-json)
 
 ## [(Bonus) Carpenter Axes](https://github.com/Invadermonky/StripMining/wiki/Carpenter-Axes)
 * [Required Properties](https://github.com/Invadermonky/StripMining/wiki/Carpenter-Axes#required-properties)
