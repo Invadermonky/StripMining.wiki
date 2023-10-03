@@ -1,0 +1,1 @@
+stripmining.cfg
