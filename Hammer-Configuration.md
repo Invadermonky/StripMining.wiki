@@ -28,7 +28,8 @@ vanilla Minecraft.
 This is the crafting material used to generate the tool. This setting will determine the tool repair
  material a well as the crafting recipe if `generateRecipes` is enabled in`stripmining.cfg`.
 
-Accepted values include OreDictionary strings, Items, and Items with metadata.
+Accepted values include OreDictionary strings, Items, and Items with metadata. Items with NBT data are
+not supported.
 ### breakarea
 ```json
 "breakarea": {
