@@ -174,7 +174,7 @@ This controls whether the tool can be enchanted, or if enchants can be applied a
 "repairable": true
 ```
 This controls whether the tool can be repaired. Setting this to `false` will disable anvil repairing.
-# Completed Example Script
+# Example Carpenter Axe Json
 ```json
 {
   "name": "test",
