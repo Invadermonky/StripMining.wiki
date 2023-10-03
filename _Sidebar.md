@@ -1,6 +1,6 @@
 ## [Home](https://github.com/Invadermonky/StripMining/wiki)
 
-## [Configuration]()
+## [Configuration](https://github.com/Invadermonky/StripMining/wiki/Configuration)
 
 ## [About StripMining](https://github.com/Invadermonky/StripMining/wiki/About-StripMining)
 * [Overview](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#overview)
