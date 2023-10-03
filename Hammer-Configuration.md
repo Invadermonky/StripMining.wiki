@@ -62,7 +62,7 @@ Below is an example of the N/S/E/W break area pattern of `"width": 5` and `"heig
 5 3 1 2 4
     2
 ```
-#### Vertical Mining
+##### Vertical Mining
 When mining up or down, the tool `width` will build right then left and the `height` will build forward
 then backwards.
 
