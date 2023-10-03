@@ -30,13 +30,7 @@ This is the crafting material used to generate the tool. This setting will deter
 
 Accepted values include OreDictionary strings, Items, and Items with metadata. Items with NBT data are
 not supported.
-### breakarea
-```json
-"breakarea": {
-    "height": 3,
-    "width": 3
-}
-```
+
 
 
 
