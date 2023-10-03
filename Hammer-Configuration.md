@@ -1,5 +1,5 @@
-## Required Properties
-### name
+# Required Properties
+## name
 ```json
 "name": "test"
 ```
@@ -8,14 +8,14 @@ be unique from other hammers.
 
 This value does not have to be unique to other tool types as it will be modified internally. The
 example will generate a RegistryName equal to `stripmining:hammer_test`.
-### displayName
+## displayName
 ```json
 "displayName": "Test Hammer"
 ```
 This is the display name of the tool itself. This value does not have to be unique and supports any
 UTF-8 encoded character. That means that the display name will support any letter supported by
 vanilla Minecraft.
-### craftingMaterial
+## craftingMaterial
 ```json
 "craftingMaterial": "ingotTest"
 ```
@@ -30,7 +30,7 @@ This is the crafting material used to generate the tool. This setting will deter
 
 Accepted values include OreDictionary strings, Items, and Items with metadata. Items with NBT data are
 not supported.
-### breakarea
+## breakarea
 ```json
 "breakarea": {
     "height": 3,
@@ -39,15 +39,15 @@ not supported.
 ```
 This controls the break area of the tool. Tools have been tested and are capable of supporting break
 areas up to `"height": 63` and `"width": 127` with only a small amount of lag.
-#### height
+### height
 This controls the height of the break area of the tool. Value must be greater than or equal to 1.
-#### width
+### width
 This controls the width of the break area of the tool. Value must be greater than or equal to 1.
 
 
 
-#### Break Pattern
-##### Horizontal Mining
+### Break Pattern
+#### Horizontal Mining
 When mining North, South, East, or West, the tool `width` will build right then left, and the `height`
 will build down one, with the remaining height above the initial block.
 
@@ -62,7 +62,7 @@ Below is an example of the N/S/E/W break area pattern of `"width": 5` and `"heig
 5 3 1 2 4
     2
 ```
-##### Vertical Mining
+#### Vertical Mining
 When mining up or down, the tool `width` will build right then left and the `height` will build forward
 then backwards.
 
@@ -77,7 +77,7 @@ Below is an example of the UP/DOWN break area pattern of `"width": 5` and `"heig
     3
     5
 ```
-### color
+## color
 ```json
 "color": {
     "red": 255,
@@ -91,7 +91,7 @@ values for `red`, `green`, and `blue` correspond to RBG color values and must be
 For more precise control over the tool coloration, check out the
 [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
 section of this wiki.
-### tier
+## tier
 ```json
 "tier": 2
 ```
@@ -100,8 +100,8 @@ These designs are based off of a template where the coloration of the tool is ge
 tool color set with the  `color` property.
 
 Accepted Values are 1, 2, or 3.
-## *Optional Properties*
-### harvestLevel *(default = 2)*
+# *Optional Properties*
+## harvestLevel *(default = 2)*
 ```json
 "harvestLevel": 2
 ```
@@ -115,7 +115,7 @@ This controls the harvest level of the tool.
 |       3       |   Obsidian   |  Diamond Pickaxe  |
 |       4       |     N/A      | (Tinker's) Ardite |
 
-### durability *(default = 500)*
+## durability *(default = 500)*
 ```json
 "durability": 500
 ```
@@ -139,7 +139,7 @@ but still close enough to resemble the original material.
 |  Iron Pickaxe   |    6.0     |
 |  Gold Pickaxe   |    12.0    |
 | Diamond Pickaxe |    8.0     |
-### damage *(default = 8.0)*
+## damage *(default = 8.0)*
 ```json
 "damage": 8.0
 ```
@@ -153,14 +153,14 @@ value.
 |  Iron Sword   |  6.0   |
 | Golden Sword  |  4.0   |
 | Diamond Sword |  7.0   |
-### attackspeed *(default = -3.3)*
+## attackspeed *(default = -3.3)*
 ```json
 "attackspeed": -3.3
 ```
 This controls the how fast the tool can attack. An attack speed of -3.5 will allow the tool to
 attack once every second. the standard calculation for this value is
 `-3.5 + (harvestLevel * 0.1) = attackspeed`.
-### enchantability *(default = 14)*
+## enchantability *(default = 14)*
 ```json
 "enchantability": 14
 ```
@@ -173,17 +173,17 @@ This controls the enchantability of the tool, or how readily the tool accepts
 |    Iron    |       14       |
 |    Gold    |       22       |
 |  Diamond   |       10       |
-### enchantable *(default = true)*
+## enchantable *(default = true)*
 ```json
 "enchantable": true
 ```
 This controls whether the tool can be enchanted, or if enchants can be applied at an anvil.
-### repairable *(default = true)*
+## repairable *(default = true)*
 ```json
 "repairable": true
 ```
 This controls whether the tool can be repaired. Setting this to `false` will disable anvil repairing.
-## Completed Example Script:
+# Completed Example Script:
 ```json
 {
   "name": "test",
