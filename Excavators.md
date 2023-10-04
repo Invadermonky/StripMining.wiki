@@ -121,16 +121,16 @@ This controls the harvest level of the tool.
 "durability": 500
 ```
 This controls the maximum durability of the tool or how many blocks it can harvest before breaking.
-The standard calculation for this value is `pickaxeDurability x 2 = excavatorDurability`.
+The standard calculation for this value is `shovelDurability x 2 = excavatorDurability`.
 
-For example, an Iron Pickaxe has 250 durability, so the Iron Excavator would have `250 x 2 = 500`
+For example, an Iron Shovel has 250 durability, so the Iron Excavator would have `250 x 2 = 500`
 durability.
 ## efficiency *(default = 6.0)*
 ```json
 "efficiency": 5.4
 ```
 This controls how fast the tool can break a block. The standard calculation for this value is
-`pickaxeEfficiency x 0.90 = excavatorEfficiency`. This will make excavators slightly slower than pickaxes,
+`shovelEfficiency x 0.90 = excavatorEfficiency`. This will make excavators slightly slower than shovels,
 but still close enough to resemble the original material.
 
 |      Tool      | Efficiency |
@@ -186,26 +186,26 @@ This controls whether the tool can be repaired. Setting this to `false` will dis
 # Example Excavator Json
 ```json
 {
- "name": "test",
- "displayName": "Test Excavator",
- "craftingMaterial": "ingotTest",
- "breakarea": {
-  "height": 3,
-  "width": 3
- },
- "color": {
-  "red": 255,
-  "green": 255,
-  "blue": 255
- },
- "tier": 2,
- "harvestLevel": 2,
- "durability": 500,
- "efficiency": 5.4,
- "damage": 5.0,
- "attackspeed": -3.1,
- "enchantability": 14,
- "enchantable": true,
- "repairable": true
+  "name": "test",
+  "displayName": "Test Excavator",
+  "craftingMaterial": "ingotTest",
+  "breakarea": {
+    "height": 3,
+    "width": 3
+  },
+  "color": {
+    "red": 255,
+    "green": 255,
+    "blue": 255
+  },
+  "tier": 2,
+  "harvestLevel": 2,
+  "durability": 500,
+  "efficiency": 5.4,
+  "damage": 5.0,
+  "attackspeed": -3.1,
+  "enchantability": 14,
+  "enchantable": true,
+  "repairable": true
 }
 ```
