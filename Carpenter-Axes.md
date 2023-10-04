@@ -1,3 +1,4 @@
+![Carpenter Axes](https://raw.githubusercontent.com/Invadermonky/StripMining/master/icons/Carpenter%20Axe%20Sprites%20v1.png)
 # Required Properties
 ## name
 ```json
