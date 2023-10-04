@@ -1,4 +1,5 @@
 # Required Properties
+![Excavators](https://raw.githubusercontent.com/Invadermonky/StripMining/master/icons/Excavator%20Sprites%20v2.png)
 ## name
 ```json
 "name": "test"
