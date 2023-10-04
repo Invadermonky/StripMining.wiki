@@ -27,7 +27,7 @@ vanilla Minecraft.
 "craftingMaterial": "minecraft:test_ingot:3"
 ```
 This is the crafting material used to generate the tool. This setting will determine the tool repair
- material a well as the crafting recipe if `generateRecipes` is enabled in`stripmining.cfg`.
+material a well as the crafting recipe if `generateRecipes` is enabled in`stripmining.cfg`.
 
 Accepted values include OreDictionary strings, Items, and Items with metadata. Items with NBT data are
 not supported.
@@ -96,7 +96,7 @@ section of this wiki.
 ```json
 "tier": 2
 ```
-This controls the appearance of the tool. StripMining excavators come with three different tool designs. 
+This controls the appearance of the tool. StripMining excavators come with three different tool designs.
 These designs are based off of a template where the coloration of the tool is generated from the base
 tool color set with the  `color` property.
 
@@ -129,51 +129,50 @@ durability.
 ```json
 "efficiency": 5.4
 ```
-This controls how fast the tool can break a block. The standard calculation for this value is 
+This controls how fast the tool can break a block. The standard calculation for this value is
 `pickaxeEfficiency x 0.90 = excavatorEfficiency`. This will make excavators slightly slower than pickaxes,
 but still close enough to resemble the original material.
 
-|      Tool       | Efficiency |
-|:---------------:|:----------:|
-|  Wood Pickaxe   |    2.0     |
-|  Stone Pickaxe  |    4.0     |
-|  Iron Pickaxe   |    6.0     |
-|  Gold Pickaxe   |    12.0    |
-| Diamond Pickaxe |    8.0     |
-## damage *(default = 8.0)*
+|      Tool      | Efficiency |
+|:--------------:|:----------:|
+|  Wood Shovel   |    2.0     |
+|  Stone Shovel  |    4.0     |
+|  Iron Shovel   |    6.0     |
+|  Gold Shovel   |    12.0    |
+| Diamond Shovel |    8.0     |
+## damage *(default = 5.0)*
 ```json
-"damage": 8.0
+"damage": 5.0
 ```
 This controls how much damage the tool deals per swing. There is no standard calculation for this
 value.
 
-|    Weapon     | Damage |
-|:-------------:|:------:|
-| Wooden Sword  |  4.0   |
-|  Stone Sword  |  5.0   |
-|  Iron Sword   |  6.0   |
-| Golden Sword  |  4.0   |
-| Diamond Sword |  7.0   |
-## attackspeed *(default = -3.3)*
+|     Weapon     | Damage |
+|:--------------:|:------:|
+| Wooden Shovel  |  4.0   |
+|  Stone Shovel  |  5.0   |
+|  Iron Shovel   |  6.0   |
+| Golden Shovel  |  4.0   |
+| Diamond Shovel |  7.0   |
+## attackspeed *(default = -3.2)*
 ```json
-"attackspeed": -3.3
+"attackspeed": -3.1
 ```
 This controls the how fast the tool can attack. An attack speed of -3.0 will allow the tool to
-attack once every second. the standard calculation for this value is
-`-3.5 + (harvestLevel * 0.1) = attackspeed`.
+attack once every second. There is no standard calculation for this value.
 ## enchantability *(default = 14)*
 ```json
 "enchantability": 14
 ```
-This controls the enchantability of the tool, or how readily the tool accepts 
+This controls the enchantability of the tool, or how readily the tool accepts
 
-|  Material  | Enchantability |
-|:----------:|:--------------:|
-|   Wooden   |       15       |
-|   Stone    |       5        |
-|    Iron    |       14       |
-|    Gold    |       22       |
-|  Diamond   |       10       |
+| Material | Enchantability |
+|:--------:|:--------------:|
+|   Wood   |       15       |
+|  Stone   |       5        |
+|   Iron   |       14       |
+|   Gold   |       22       |
+| Diamond  |       10       |
 ## enchantable *(default = true)*
 ```json
 "enchantable": true
@@ -187,26 +186,26 @@ This controls whether the tool can be repaired. Setting this to `false` will dis
 # Example Excavator Json
 ```json
 {
-  "name": "test",
-  "displayName": "Test Excavator",
-  "craftingMaterial": "ingotTest",
-  "breakarea": {
-    "height": 3,
-    "width": 3
-  },
-  "color": {
-    "red": 255,
-    "green": 255,
-    "blue": 255
-  },
-  "tier": 2,
-  "harvestLevel": 2,
-  "durability": 500,
-  "efficiency": 5.4,
-  "damage": 8.0,
-  "attackspeed": -3.3,
-  "enchantability": 14,
-  "enchantable": true,
-  "repairable": true
+ "name": "test",
+ "displayName": "Test Excavator",
+ "craftingMaterial": "ingotTest",
+ "breakarea": {
+  "height": 3,
+  "width": 3
+ },
+ "color": {
+  "red": 255,
+  "green": 255,
+  "blue": 255
+ },
+ "tier": 2,
+ "harvestLevel": 2,
+ "durability": 500,
+ "efficiency": 5.4,
+ "damage": 5.0,
+ "attackspeed": -3.1,
+ "enchantability": 14,
+ "enchantable": true,
+ "repairable": true
 }
 ```
