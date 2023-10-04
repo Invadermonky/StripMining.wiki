@@ -18,27 +18,27 @@ While the template generation is effective enough in most cases, occasionally a 
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "borderLight" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "shadingDark" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "shadingLight" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "reflectDark" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "reflectLight" : {
       "red": 255,
       "green": 255,
@@ -46,13 +46,48 @@ While the template generation is effective enough in most cases, occasionally a 
     }
   }
 ```
-## Template Color Properties
-### borderDark _(Template Color - RED {255, 0, 0})_
-### borderLight _(Template Color - GREEN {0, 255, 0})_
-### shadingDark _(Template Color - BLUE {0, 0, 255})_
-### shadingLight _(Template Color - YELLOW {255, 255, 0})_
-### reflectDark _(Template Color - MAGENTA {255, 0, 255})_
-### reflectLight _(Template Color - CYAN {0, 255, 255})_
+# Getting Started
+The first step to begin modifying a sprite's color is to enable `B:robustLogging=true` in `stripmining.cfg` add `"templateColor": {}` to the bottom of the specific tool Json.
+
+This will print a large amount of information to the `latest.log` found in the `logs` folder. You can search for the name of the json file you are attempting to modify, and the logger will read something like, `Parsing File: hammer_test.json`.
+
+With the addition of the `"templateColors": {}` property, the logger will print all currently used template color values. Once you have the color you wish to modify, simply add it to the `"templateColors": {}` object as shown above.
+
+**Note:** All template color properties are optional. If you only want to change one or two colors, you can simply exclude the unchanged properties.
+Example:
+```json
+  "templateColors": {
+    "borderLight" : {
+      "red": 230,
+      "green": 225,
+      "blue": 0
+    },
+    "reflectLight" : {
+      "red": 0,
+      "green": 0,
+      "blue": 120
+    }
+  }
+```
+# Template Color Properties
+## borderDark
+Template Color: RED {255, 0, 0}
+This is the darker border color. Used along the back face of tools.
+## borderLight
+Template Color: GREEN {0, 255, 0}
+This is the lighter border color. Used along the front face of tools.
+## shadingDark
+Template Color: BLUE {0, 0, 255}
+This is darker shading color. Used along the back and bottom of tools to provide depth.
+## shadingLight
+Template Color: YELLOW {255, 255, 0}
+This is the lighter shading color. Used along the top of tools and along the border of any `shadingDark`.
+## reflectDark
+Template Color: MAGENTA {255, 0, 255}
+This is a darker brightened color. Used along the front face of tools to give it the appearance of reflecting light.
+## reflectLight
+Template Color: CYAN {0, 255, 255}
+This is a very bright color. Used along the front edge of tools to give them the impression of sharpness.
 # Completed Example Script
 ```json
 {
@@ -82,27 +117,27 @@ While the template generation is effective enough in most cases, occasionally a 
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "borderLight" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "shadingDark" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "shadingLight" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "reflectDark" : {
       "red": 255,
       "green": 255,
       "blue": 255
-    }
+    },
     "reflectLight" : {
       "red": 255,
       "green": 255,
