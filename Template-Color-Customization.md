@@ -1,6 +1,8 @@
 # Template Colors
 StripMining features a template system used to generate tool sprites using a base color and a tool tier. The template works by taking the base color and darkening or lightening the color by a percentage, then substituting the new colors into the template using a color map. The following is a table listing the color adjustments and mapping.
 
+![Template Sprites](https://raw.githubusercontent.com/Invadermonky/StripMining/master/icons/template_sprites.png)
+
 |   Property   |  Color  |   RGB Value   |  Type   | Adjust % | Description                        |
 |:------------:|:-------:|:-------------:|:-------:|:--------:|:-----------------------------------|
 |  borderDark  |   RED   |   255, 0, 0   | Darken  |   -20%   | Used for dark borders              | 
