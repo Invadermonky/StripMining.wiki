@@ -49,7 +49,7 @@ While the template generation is effective enough in most cases, occasionally a 
   }
 ```
 # Getting Started
-The first step to begin modifying a sprite's color is to enable `B:robustLogging=true` in `stripmining.cfg` and add `"templateColor": {}` to the bottom of the specific tool Json.
+The first step to begin modifying a sprite's color is to enable `B:robustLogging=true` in `stripmining.cfg` and add `"templateColors": {}` to the bottom of the specific tool Json.
 
 This will print a large amount of information to the `latest.log` found in the `logs` folder. You can search for the name of the json file you are attempting to modify, and the logger will read something like, `Parsing File: hammer_test.json`.
 
