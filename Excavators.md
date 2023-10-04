@@ -158,7 +158,7 @@ value.
 ```json
 "attackspeed": -3.3
 ```
-This controls the how fast the tool can attack. An attack speed of -3.5 will allow the tool to
+This controls the how fast the tool can attack. An attack speed of -3.0 will allow the tool to
 attack once every second. the standard calculation for this value is
 `-3.5 + (harvestLevel * 0.1) = attackspeed`.
 ## enchantability *(default = 14)*
