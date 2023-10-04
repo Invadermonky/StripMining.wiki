@@ -125,7 +125,7 @@ The standard calculation for this value is `pickaxeDurability x 2 = hammerDurabi
 
 For example, an Iron Pickaxe has 250 durability, so the Iron Hammer would have `250 x 2 = 500`
 durability.
-### efficiency *(default = 6.0)*
+## efficiency *(default = 6.0)*
 ```json
 "efficiency": 5.4
 ```
