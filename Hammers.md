@@ -1,5 +1,5 @@
-# Required Properties
 ![Hammers](https://raw.githubusercontent.com/Invadermonky/StripMining/master/icons/Hammer%20Sprites%20v6.png)
+# Required Properties
 ## name
 ```json
 "name": "test"
