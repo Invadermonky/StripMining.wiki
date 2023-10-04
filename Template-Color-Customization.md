@@ -53,8 +53,32 @@ This will print a large amount of information to the `latest.log` found in the `
 
 With the addition of the `"templateColors": {}` property, the logger will print all currently used template color values. Once you have the color you wish to modify, simply add it to the `"templateColors": {}` object as shown above.
 
-**Note:** All template color properties are optional. If you only want to change one or two colors, you can simply exclude the unchanged properties.
-Example:
+## borderDark
+Template Color: RED {255, 0, 0}
+This is the darker border color. Used along the back face of tools.
+
+## borderLight
+Template Color: GREEN {0, 255, 0}
+This is the lighter border color. Used along the front face of tools.
+
+## shadingDark
+Template Color: BLUE {0, 0, 255}
+This is darker shading color. Used along the back and bottom of tools to provide depth.
+
+## shadingLight
+Template Color: YELLOW {255, 255, 0}
+This is the lighter shading color. Used along the top of tools and along the border of any `shadingDark`.
+
+## reflectDark
+Template Color: MAGENTA {255, 0, 255}
+This is a darker brightened color. Used along the front face of tools to give it the appearance of reflecting light.
+
+## reflectLight
+Template Color: CYAN {0, 255, 255}
+This is a very bright color. Used along the front edge of tools to give them the impression of sharpness.
+
+\
+<ins>**Note:**</ins> All template color properties are optional. If you only want to change one or two colors, you can simply exclude the unchanged properties.
 ```json
   "templateColors": {
     "borderLight" : {
@@ -69,25 +93,6 @@ Example:
     }
   }
 ```
-# Template Color Properties
-## borderDark
-Template Color: RED {255, 0, 0}
-This is the darker border color. Used along the back face of tools.
-## borderLight
-Template Color: GREEN {0, 255, 0}
-This is the lighter border color. Used along the front face of tools.
-## shadingDark
-Template Color: BLUE {0, 0, 255}
-This is darker shading color. Used along the back and bottom of tools to provide depth.
-## shadingLight
-Template Color: YELLOW {255, 255, 0}
-This is the lighter shading color. Used along the top of tools and along the border of any `shadingDark`.
-## reflectDark
-Template Color: MAGENTA {255, 0, 255}
-This is a darker brightened color. Used along the front face of tools to give it the appearance of reflecting light.
-## reflectLight
-Template Color: CYAN {0, 255, 255}
-This is a very bright color. Used along the front edge of tools to give them the impression of sharpness.
 # Completed Example Script
 ```json
 {
