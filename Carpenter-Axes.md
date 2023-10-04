@@ -27,7 +27,7 @@ vanilla Minecraft.
 "craftingMaterial": "minecraft:test_ingot:3"
 ```
 This is the crafting material used to generate the tool. This setting will determine the tool repair
- material a well as the crafting recipe if `generateRecipes` is enabled in`stripmining.cfg`.
+material a well as the crafting recipe if `generateRecipes` is enabled in`stripmining.cfg`.
 
 Accepted values include OreDictionary strings, Items, and Items with metadata. Items with NBT data are
 not supported.
@@ -120,31 +120,31 @@ durability.
 ```json
 "efficiency": 5.4
 ```
-This controls how fast the tool can break a block. The standard calculation for this value is 
+This controls how fast the tool can break a block. The standard calculation for this value is
 `pickaxeEfficiency x 0.90 = carpenteraxeEfficiency`. This will make carpenter axes slightly slower than pickaxes,
 but still close enough to resemble the original material.
 
-|      Tool       | Efficiency |
-|:---------------:|:----------:|
-|  Wood Pickaxe   |    2.0     |
-|  Stone Pickaxe  |    4.0     |
-|  Iron Pickaxe   |    6.0     |
-|  Gold Pickaxe   |    12.0    |
-| Diamond Pickaxe |    8.0     |
+|    Tool     | Efficiency |
+|:-----------:|:----------:|
+|  Wood Axe   |    2.0     |
+|  Stone Axe  |    4.0     |
+|  Iron Axe   |    6.0     |
+|  Gold Axe   |    12.0    |
+| Diamond Axe |    8.0     |
 ## damage *(default = 8.0)*
 ```json
-"damage": 8.0
+"damage": 9.0
 ```
 This controls how much damage the tool deals per swing. There is no standard calculation for this
 value.
 
-|    Weapon     | Damage |
-|:-------------:|:------:|
-| Wooden Sword  |  4.0   |
-|  Stone Sword  |  5.0   |
-|  Iron Sword   |  6.0   |
-| Golden Sword  |  4.0   |
-| Diamond Sword |  7.0   |
+|   Weapon    | Damage |
+|:-----------:|:------:|
+| Wooden Axe  |  7.0   |
+|  Stone Axe  |  9.0   |
+|  Iron Axe   |  9.0   |
+| Golden Axe  |  7.0   |
+| Diamond Axe |  9.0   |
 ## attackspeed *(default = -3.1)*
 ```json
 "attackspeed": -3.1
@@ -156,7 +156,7 @@ attack once every second. the standard calculation for this value is
 ```json
 "enchantability": 14
 ```
-This controls the enchantability of the tool, or how readily the tool accepts 
+This controls the enchantability of the tool, or how readily the tool accepts
 
 |  Material  | Enchantability |
 |:----------:|:--------------:|
@@ -178,25 +178,25 @@ This controls whether the tool can be repaired. Setting this to `false` will dis
 # Example Carpenter Axe Json
 ```json
 {
-  "name": "test",
-  "displayName": "Test Carpenter Axe",
-  "craftingMaterial": "ingotTest",
-  "breakarea": {
-    "height": 3,
-    "width": 3
-  },
-  "color": {
-    "red": 255,
-    "green": 255,
-    "blue": 255
-  },
-  "harvestLevel": 2,
-  "durability": 500,
-  "efficiency": 5.4,
-  "damage": 8.0,
-  "attackspeed": -3.3,
-  "enchantability": 14,
-  "enchantable": true,
-  "repairable": true
+ "name": "test",
+ "displayName": "Test Carpenter Axe",
+ "craftingMaterial": "ingotTest",
+ "breakarea": {
+  "height": 3,
+  "width": 3
+ },
+ "color": {
+  "red": 255,
+  "green": 255,
+  "blue": 255
+ },
+ "harvestLevel": 2,
+ "durability": 500,
+ "efficiency": 5.4,
+ "damage": 9.0,
+ "attackspeed": -3.1,
+ "enchantability": 14,
+ "enchantable": true,
+ "repairable": true
 }
 ```
