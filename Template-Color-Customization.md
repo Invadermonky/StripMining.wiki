@@ -1,7 +1,7 @@
 # Template Colors
-StripMining features a template system used to generate tool sprites using a base color and a tool tier. The template works by taking the base color and darkening or lightening the color by a percentage, then substituting the new colors into the template using a color map. The following is a table listing the color adjustments and mapping.
-
 ![Template Sprites](https://raw.githubusercontent.com/Invadermonky/StripMining/master/icons/template_sprites.png)
+
+StripMining features a template system used to generate tool sprites using a base color and a tool tier. The template works by taking the base color and darkening or lightening the color by a percentage, then substituting the new colors into the template using a color map. The following is a table listing the color adjustments and mapping.
 
 |   Property   |  Color  |   RGB Value   |  Type   | Adjust % | Description                        |
 |:------------:|:-------:|:-------------:|:-------:|:--------:|:-----------------------------------|
@@ -49,34 +49,34 @@ While the template generation is effective enough in most cases, occasionally a 
   }
 ```
 # Getting Started
-The first step to begin modifying a sprite's color is to enable `B:robustLogging=true` in `stripmining.cfg` add `"templateColor": {}` to the bottom of the specific tool Json.
+The first step to begin modifying a sprite's color is to enable `B:robustLogging=true` in `stripmining.cfg` and add `"templateColor": {}` to the bottom of the specific tool Json.
 
 This will print a large amount of information to the `latest.log` found in the `logs` folder. You can search for the name of the json file you are attempting to modify, and the logger will read something like, `Parsing File: hammer_test.json`.
 
 With the addition of the `"templateColors": {}` property, the logger will print all currently used template color values. Once you have the color you wish to modify, simply add it to the `"templateColors": {}` object as shown above.
 
 ## borderDark
-Template Color: RED {255, 0, 0}
+Template Color: RED {255, 0, 0}\
 This is the darker border color. Used along the back face of tools.
 
 ## borderLight
-Template Color: GREEN {0, 255, 0}
+Template Color: GREEN {0, 255, 0}\
 This is the lighter border color. Used along the front face of tools.
 
 ## shadingDark
-Template Color: BLUE {0, 0, 255}
+Template Color: BLUE {0, 0, 255}\
 This is darker shading color. Used along the back and bottom of tools to provide depth.
 
 ## shadingLight
-Template Color: YELLOW {255, 255, 0}
+Template Color: YELLOW {255, 255, 0}\
 This is the lighter shading color. Used along the top of tools and along the border of any `shadingDark`.
 
 ## reflectDark
-Template Color: MAGENTA {255, 0, 255}
+Template Color: MAGENTA {255, 0, 255}\
 This is a darker brightened color. Used along the front face of tools to give it the appearance of reflecting light.
 
 ## reflectLight
-Template Color: CYAN {0, 255, 255}
+Template Color: CYAN {0, 255, 255}\
 This is a very bright color. Used along the front edge of tools to give them the impression of sharpness.
 
 \
