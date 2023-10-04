@@ -24,3 +24,6 @@
 * [Example Carpenter Axe Json](https://github.com/Invadermonky/StripMining/wiki/Carpenter-Axes#example-carpenter-axe-json)
 
 ## [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
+* [Template Colors](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization#template-colors)
+* [Getting Started](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization#getting-started)
+* [Complete Example Script](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization#completed-example-script)
