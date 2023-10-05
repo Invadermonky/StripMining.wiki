@@ -1,12 +1,12 @@
 ## [Home](https://github.com/Invadermonky/StripMining/wiki)
 
-## [Configuration](https://github.com/Invadermonky/StripMining/wiki/Configuration)
-
 ## [About StripMining](https://github.com/Invadermonky/StripMining/wiki/About-StripMining)
 * [Overview](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#overview)
 * [Excavators](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#excavators)
 * [Hammers](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#hammers)
 * [(Bonus) Carpenter Axes](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#bonus-carpenter-axes)
+
+## [Configuration](https://github.com/Invadermonky/StripMining/wiki/Configuration)
 
 ## [Hammers](https://github.com/Invadermonky/StripMining/wiki/Hammers)
 * [Required Properties](https://github.com/Invadermonky/StripMining/wiki/Hammers#required-properties)
