@@ -142,9 +142,9 @@ but still close enough to resemble the original material.
 |  Iron Pickaxe   |    6.0     |
 |  Gold Pickaxe   |    12.0    |
 | Diamond Pickaxe |    8.0     |
-## damage *(default = 8.0)*
+## damage *(default = 10.0)*
 ```json
-"damage": 8.0
+"damage": 10.0
 ```
 This controls how much damage the tool deals per swing. There is no standard calculation for this
 value.
