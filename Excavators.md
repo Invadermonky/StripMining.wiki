@@ -96,6 +96,8 @@ section of this wiki.
 ```json
 "tier": 2
 ```
+![](https://github.com/Invadermonky/StripMining/blob/master/icons/Excavator%20Tiers.png?raw=true)
+
 This controls the appearance of the tool. StripMining excavators come with three different tool designs.
 These designs are based off of a template where the coloration of the tool is generated from the base
 tool color set with the  `color` property.
