@@ -100,6 +100,8 @@ This controls the appearance of the tool. StripMining hammers come with three di
 These designs are based off of a template where the coloration of the tool is generated from the base
 tool color set with the  `color` property.
 
+![](https://github.com/Invadermonky/StripMining/blob/master/icons/Hammer%20Tiers.png?raw=true)
+
 Accepted Values are 1, 2, or 3.
 # *Optional Properties*
 ## harvestLevel *(default = 2)*
