@@ -167,7 +167,7 @@ attack once every second. the standard calculation for this value is
 ```json
 "enchantability": 14
 ```
-This controls the enchantability of the tool, or how readily the tool accepts 
+This controls the enchantability of the tool, or how readily the tool accepts enchants.
 
 |  Material  | Enchantability |
 |:----------:|:--------------:|
