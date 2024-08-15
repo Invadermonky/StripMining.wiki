@@ -132,10 +132,10 @@ ore when prospecting with this tool, you can place the value here.
 3. Global Blacklist (`stripmining.cfg`)
 4. Global Whitelist (`stripmining.cfg`)
 
-### Putting it all together
+### Putting it all together (See [here](https://github.com/Invadermonky/StripMining/blob/master/icons/prospecting_per_tool_settings.gif))
 The combination of global and tool-specific blacklists and whitelists allow you to create tools specific to your needs.
 It is very easy to create tools used to search for specific ores or resources. (Examples produced assuming default global
-blacklist/whitelist configuration)
+blacklist/whitelist configuration) 
 
 - Diamond Finder - only looks for diamond ore in nearby blocks
 ```json
