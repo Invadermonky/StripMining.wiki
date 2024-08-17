@@ -4,6 +4,7 @@
 * [Overview](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#overview)
 * [Excavators](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#excavators)
 * [Hammers](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#hammers)
+* [Prospecting Picks](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#prospecting-picks)
 * [(Bonus) Carpenter Axes](https://github.com/Invadermonky/StripMining/wiki/About-StripMining#bonus-carpenter-axes)
 
 ## [Configuration](https://github.com/Invadermonky/StripMining/wiki/Configuration)
