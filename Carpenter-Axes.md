@@ -92,7 +92,25 @@ values for `red`, `green`, and `blue` correspond to RBG color values and must be
 For more precise control over the tool coloration, check out the
 [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
 section of this wiki.
+
+---
+
 # *Optional Properties*
+## tier *(default = 1)*
+```json
+"tier": 1
+```
+This controls the appearance of the tool. StripMining carpenter axes only have one tool design. This
+design is based off of a template where the coloration of the tool is generated from the base tool
+color set with the  `color` property.
+
+![](https://github.com/Invadermonky/StripMining/blob/master/icons/images/Carpenter%20Axe.png?raw=true)
+
+Accepted Values are 0 or 1.
+
+> [!NOTE]
+> Setting the `tier` value to 0 will disable dynamic sprite generation, allowing the use of custom models and textures.
+
 ## harvestLevel *(default = 2)*
 ```json
 "harvestLevel": 2

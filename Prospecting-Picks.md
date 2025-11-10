@@ -53,8 +53,24 @@ For more precise control over the tool coloration, check out the
 [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
 section of this wiki.
 
+---
 
 # Optional Properties
+
+## tier *(default = 1)*
+```json
+"tier": 1
+```
+This controls the appearance of the tool. StripMining prospecting picks only have one tool design. This
+design is based off of a template where the coloration of the tool is generated from the base tool
+color set with the  `color` property.
+
+![](https://github.com/Invadermonky/StripMining/blob/master/icons/images/Prospecting%20Pick.png?raw=true)
+
+Accepted Values are 0 or 1.
+
+> [!NOTE]
+> Setting the `tier` value to 0 will disable dynamic sprite generation, allowing the use of custom models and textures.
 
 ## scanradius *(default = 6)*
 This setting determines how many blocks will be scanned. The scan radius determines the volume of blocks scanned centered

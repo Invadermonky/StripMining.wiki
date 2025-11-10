@@ -92,6 +92,7 @@ values for `red`, `green`, and `blue` correspond to RBG color values and must be
 For more precise control over the tool coloration, check out the
 [Template Color Customization](https://github.com/Invadermonky/StripMining/wiki/Template-Color-Customization)
 section of this wiki.
+
 ## tier
 ```json
 "tier": 2
@@ -100,9 +101,15 @@ This controls the appearance of the tool. StripMining excavators come with three
 These designs are based off of a template where the coloration of the tool is generated from the base
 tool color set with the  `color` property.
 
-![](https://github.com/Invadermonky/StripMining/blob/master/icons/Excavator%20Tiers.png?raw=true)
+![](https://github.com/Invadermonky/StripMining/blob/master/icons/images/Excavator%20Tiers.png?raw=true)
 
 Accepted Values are 1, 2, or 3.
+
+> [!NOTE]
+> Setting the `tier` value to 0 will disable dynamic sprite generation, allowing the use of custom models and textures.
+
+---
+
 # *Optional Properties*
 ## harvestLevel *(default = 2)*
 ```json
